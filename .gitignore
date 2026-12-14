@@ -1,3 +1,18 @@
+<<<<<<< HEAD
 # https://dart.dev/tools/private-files
 # Created by `dart pub`
 .dart_tool/
+=======
+# Default ignored files
+/shelf/
+/workspace.xml
+# Markdown personal settings
+/markdown.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+>>>>>>> b39013678d848d74ec1e8d7c861d29e4d604b426
