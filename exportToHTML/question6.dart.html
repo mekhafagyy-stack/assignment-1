@@ -1,0 +1,45 @@
+<html>
+<head>
+<title>question6.dart</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #a9b7c6;}
+.s1 { color: #6a8759;}
+.s2 { color: #cc7832;}
+</style>
+</head>
+<body bgcolor="#2b2b2b">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+question6.dart</font>
+</center></td></tr></table>
+<pre>
+
+<span class="s0">import </span><span class="s1">'dart:io'</span><span class="s2">;</span>
+
+<span class="s2">void </span><span class="s0">main() {</span>
+
+  <span class="s0">print(</span><span class="s1">&quot;Enter first number:&quot;</span><span class="s0">)</span><span class="s2">;</span>
+  <span class="s0">int a = int.parse(stdin.readLineSync()!)</span><span class="s2">;</span>
+
+  <span class="s0">print(</span><span class="s1">&quot;Enter second number:&quot;</span><span class="s0">)</span><span class="s2">;</span>
+  <span class="s0">int b = int.parse(stdin.readLineSync()!)</span><span class="s2">;</span>
+
+  <span class="s0">print(</span><span class="s1">&quot;Enter third number:&quot;</span><span class="s0">)</span><span class="s2">;</span>
+  <span class="s0">int c = int.parse(stdin.readLineSync()!)</span><span class="s2">;</span>
+
+  <span class="s0">int max = (a &gt; b)</span>
+      <span class="s0">? ((a &gt; c) ? a : c)</span>
+      <span class="s0">: ((b &gt; c) ? b : c)</span><span class="s2">;</span>
+
+  <span class="s0">int min = (a &lt; b)</span>
+      <span class="s0">? ((a &lt; c) ? a : c)</span>
+      <span class="s0">: ((b &lt; c) ? b : c)</span><span class="s2">;</span>
+
+  <span class="s0">print(</span><span class="s1">&quot;Maximum = </span><span class="s0">$max</span><span class="s1">&quot;</span><span class="s0">)</span><span class="s2">;</span>
+  <span class="s0">print(</span><span class="s1">&quot;Minimum = </span><span class="s0">$min</span><span class="s1">&quot;</span><span class="s0">)</span><span class="s2">;</span>
+<span class="s0">}</span>
+</pre>
+</body>
+</html>

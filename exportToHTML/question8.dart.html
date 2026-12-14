@@ -1,0 +1,57 @@
+<html>
+<head>
+<title>question8.dart</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #a9b7c6;}
+.s1 { color: #6a8759;}
+.s2 { color: #cc7832;}
+.s3 { color: #808080;}
+</style>
+</head>
+<body bgcolor="#2b2b2b">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+question8.dart</font>
+</center></td></tr></table>
+<pre><span class="s0">import </span><span class="s1">'dart:io'</span><span class="s2">;</span>
+
+<span class="s2">void </span><span class="s0">main() {</span>
+
+  <span class="s0">print(</span><span class="s1">&quot;Enter the student's grade:&quot;</span><span class="s0">)</span><span class="s2">;</span>
+  <span class="s0">String grade = stdin.readLineSync()!</span><span class="s2">;</span>
+
+  <span class="s2">switch </span><span class="s0">(grade) {</span>
+
+    <span class="s2">case </span><span class="s1">'a' </span><span class="s0">|| </span><span class="s1">'A'</span><span class="s0">: </span><span class="s3">// i wrote both letter because the may enter a small letter or capital letter</span>
+
+      <span class="s0">print(</span><span class="s1">&quot;Excellent!&quot;</span><span class="s0">)</span><span class="s2">;</span>
+      <span class="s2">break;</span>
+
+    <span class="s2">case </span><span class="s1">'b' </span><span class="s0">|| </span><span class="s1">'B'</span><span class="s0">:</span>
+
+      <span class="s0">print(</span><span class="s1">&quot;OUTSTANDING&quot;</span><span class="s0">)</span><span class="s2">;</span>
+      <span class="s2">break;</span>
+
+    <span class="s2">case </span><span class="s1">'c'</span><span class="s0">|| </span><span class="s1">'C'</span><span class="s0">:</span>
+
+      <span class="s0">print(</span><span class="s1">&quot;Good&quot;</span><span class="s0">)</span><span class="s2">;</span>
+      <span class="s2">break;</span>
+
+    <span class="s2">case </span><span class="s1">'d' </span><span class="s0">|| </span><span class="s1">'D'</span><span class="s0">:</span>
+      <span class="s0">print(</span><span class="s1">&quot;Do better&quot;</span><span class="s0">)</span><span class="s2">;</span>
+      <span class="s2">break;</span>
+
+    <span class="s2">case </span><span class="s1">'f' </span><span class="s0">|| </span><span class="s1">'F'</span><span class="s0">:</span>
+
+      <span class="s0">print(</span><span class="s1">&quot;Failed&quot;</span><span class="s0">)</span><span class="s2">;</span>
+      <span class="s2">break;</span>
+
+    <span class="s2">default</span><span class="s0">:</span>
+      <span class="s0">print(</span><span class="s1">&quot;Invalid grade&quot;</span><span class="s0">)</span><span class="s2">;</span>
+  <span class="s0">}</span>
+<span class="s0">}</span>
+</pre>
+</body>
+</html>
